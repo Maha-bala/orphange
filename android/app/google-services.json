@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "226274915516",
+    "firebase_url": "https://reminderdbs-default-rtdb.firebaseio.com",
+    "project_id": "reminderdbs",
+    "storage_bucket": "reminderdbs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226274915516:android:bcbe8a472e819b80928cb9",
+        "android_client_info": {
+          "package_name": "com.example.orphange"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "226274915516-n2g1grda6njl3fahtqr6bnu96rmrf066.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkPcyUnQ7wdhU29jd7ERN5P13EMy1sN1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "226274915516-n2g1grda6njl3fahtqr6bnu96rmrf066.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
